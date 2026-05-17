@@ -1,0 +1,3 @@
+pyTelegramBotAPI
+chmod +x install.sh && ./install.sh
+python main.py
